@@ -1,5 +1,5 @@
 # CYBER PHP REPO
-## ****open directory assignment:
+## open directory assignment:
 <pre>
 Add the following code to three different folders in your localhost/html/ directory
 
