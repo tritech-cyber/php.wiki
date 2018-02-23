@@ -1,7 +1,6 @@
 # CYBER PHP REPO
+## ****open directory assignment:
 <pre>
-
-open directory assignment:
 Add the following code to three different folders in your localhost/html/ directory
 
 opendir.images.index.php.version1.txt 	
